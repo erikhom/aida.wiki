@@ -1,0 +1,2 @@
+AIDA is an algorithm comprised small different methods fitted together to perform deconvolution job while presence the balance and edges in an image.
+These methods allow AIDA to perform better than standard lucy and wiener filter.
